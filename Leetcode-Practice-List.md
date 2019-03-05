@@ -2,8 +2,8 @@ From [chubbysingh/coding/wiki](https://github.com/chubbysingh/coding/wiki/LeetCo
 
 ## Main Questions
 
-| ✓   | No. | Title | Difficulty | Companies | Top Question |
-| --- | --- | --- | --- | --- | --- |
+| [✓] | No. | Title                                                     | Difficulty | Companies                                | Top Question |
+| --- | --- | --------------------------------------------------------- | ---------- | ---------------------------------------- | ------------ |
 | [ ] | 1   | Fizz Buzz                                                 | Easy       | C                                        | Yes          |
 | [ ] | 2   | Two Sum                                                   | Easy       | LinkedIn, Uber, Airbnb, Facebook         | Yes          |
 | [ ] | 3   | Reverse Integer                                           | Easy       |                                          | Yes          |
@@ -246,7 +246,7 @@ From [chubbysingh/coding/wiki](https://github.com/chubbysingh/coding/wiki/LeetCo
 
 ## Extra Questions
 
-| ✓   | No. | Title                                                      | Difficulty | Companies | Top Question |
+| [✓] | No. | Title                                                      | Difficulty | Companies | Top Question |
 | --- | --- | ---------------------------------------------------------- | ---------- | --------- | ------------ |
 | [ ] | 240 | ZigZag Conversion                                          | Medium     |           |              |
 | [ ] | 241 | Palindrome Number                                          | Easy       |           |              |
